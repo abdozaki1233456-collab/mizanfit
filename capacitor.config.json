@@ -1,0 +1,17 @@
+{
+  "appId": "com.abdozaki.mizanfit",
+  "appName": "MizanFit",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0A101D",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0A101D",
+      "showSpinner": false
+    }
+  }
+}
