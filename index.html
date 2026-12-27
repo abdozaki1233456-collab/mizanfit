@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="مِيزان (MizanFit) — تطبيق تمارين منزلية وصحة جسدية مخصص بوزن الجسم فقط، آمن للركبة، وفك تيبّس القعدة والمذاكرة." />
+  <meta name="description" content="مِيزان (MizanFit v2) — تطبيق تمارين منزلية متحركة وصحة جسدية بوزن الجسم فقط، خريطة عضلات، مصمم تمارين، مدرب صوتي، آمن للركبة." />
   <meta name="theme-color" content="#10B981" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="مِيزان" />
-  <title>مِيزان — MizanFit | تمارين منزلية وصحة جسدية</title>
+  <title>مِيزان — MizanFit v2 | تمارين منزلية وصحة جسدية</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="96x96" href="./assets/favicon-96.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
@@ -22,7 +22,7 @@
           <img src="./assets/icon-192.png" alt="MizanFit" class="brand-icon" />
           <div>
             <div class="brand-title" id="brand-title">مِيزان</div>
-            <div class="brand-sub" id="brand-sub">تمارين منزلية • وزن الجسم</div>
+            <div class="brand-sub" id="brand-sub">تمارين متحركة • وزن الجسم</div>
           </div>
         </div>
         <div class="header-actions">
@@ -42,14 +42,22 @@
       <div class="container nav-grid" id="bottom-nav"></div>
     </nav>
 
+    <!-- Full-Screen Guided Workout Player -->
     <div id="player-modal" class="modal hidden">
       <div class="player-inner" id="player-content"></div>
     </div>
 
-    <div id="detail-modal" class="modal-backdrop hidden" onclick="closeDetailIfBackdrop(event)">
+    <!-- Exercise Detail + Animated Demo + Video Link Sheet -->
+    <div id="detail-modal" class="modal-backdrop hidden" onclick="closeModalBackdrop(event,'detail-modal')">
       <div class="sheet fade-up" id="detail-content"></div>
     </div>
 
+    <!-- Custom Workout Builder Modal -->
+    <div id="builder-modal" class="modal-backdrop hidden" onclick="closeModalBackdrop(event,'builder-modal')">
+      <div class="sheet fade-up" id="builder-content"></div>
+    </div>
+
+    <!-- Toast -->
     <div id="toast" class="toast hidden">
       <div class="toast-inner" id="toast-text"></div>
     </div>
